@@ -1,6 +1,6 @@
-Welcome to the TillerPodSpecRepo wiki!
+# Welcome to the TillerPodSpecRepo wiki!
 
-Step to create a POD: 
+## Step to create a POD: 
 
 pod lib create RepoName
 
@@ -10,14 +10,16 @@ Push repo on github
 
 Create and Push Tags
 
-Run: 
+
+## Run: 
 
 pod repo add RepoName SpecRepoURL
 
 pod repo push RepoName RepoName.podspec
 
 
-In project podfile: 
+
+## In project podfile: 
 
 source 'SpecRepoURL'
 
